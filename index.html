@@ -166,7 +166,16 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
 .nav-bar::-webkit-scrollbar{display:none}
 .nav-link{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:white;text-decoration:none;padding:18px 16px;white-space:nowrap;border-bottom:3px solid transparent;transition:all .2s}
 .nav-link:hover{border-bottom:3px solid white;background:rgba(0,0,0,0.12)}
-@media(max-width:768px){.nav-bar{padding:0 6px}.nav-link{padding:16px 10px;font-size:11px;letter-spacing:.1em;font-weight:700}}
+.package-card{position:relative}
+.package-badge{position:absolute;top:-13px;left:24px;background:var(--gold);color:white;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,0.15);z-index:2}
+.secondary-packages-heading{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;color:var(--text-dark);text-align:center;margin:56px 0 8px;}
+.secondary-packages-sub{font-size:13px;color:var(--text-mid);text-align:center;margin-bottom:32px;}
+.package-details{margin-top:8px;border-top:1px solid var(--border);padding-top:4px}
+.package-details summary{cursor:pointer;list-style:none;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--terracotta);padding:14px 0;display:flex;align-items:center;gap:8px;user-select:none}
+.package-details summary::-webkit-details-marker{display:none}
+.package-details summary::after{content:'▾';font-size:12px;transition:transform .2s;margin-left:auto;color:var(--terracotta)}
+.package-details[open] summary::after{transform:rotate(180deg)}
+.package-details .package-includes{margin-top:8px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18381988886"></script>
@@ -186,7 +195,7 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
     <h1 class="hero-headline">Rest is coming.<br><em>You've got this.</em></h1>
     <p class="hero-sub">Expert newborn support rooted in clinical midwifery, evidence-based care, and genuine belief that you already know your baby better than anyone.</p>
     <p class="hero-personal">As a mom of two, I've lived every exhausted, uncertain, beautiful moment of this. I built this service because every family deserves a village — and I want to be part of yours.</p>
-    <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Get in touch</a>
+    <a href="#enquire" class="cta-btn">Get in touch</a>
     <p class="cta-note">Maryland &amp; Virtual — serving families worldwide</p>
   </div>
   <div class="hero-image-panel">
@@ -213,11 +222,10 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
   <a href="#about" class="nav-link">About</a>
   <a href="#why" class="nav-link">Why Support</a>
   <a href="#award" class="nav-link">Recognition</a>
-  <a href="#enquire" class="nav-link">Enquire</a>
   <a href="#packages" class="nav-link">Packages</a>
   <a href="#military" class="nav-link">Military Families</a>
   <a href="#faq" class="nav-link">FAQs</a>
-  <a href="#contact" class="nav-link">Contact</a>
+  <a href="#enquire" class="nav-link">Contact</a>
 </nav>
 
 <div style="background:var(--text-dark);padding:4px 80px 12px"><span style="font-size:9px;color:rgba(255,255,255,.3);letter-spacing:.03em;font-style:italic"><sup>*</sup> certification in progress</span></div>
@@ -310,9 +318,17 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
       </div>
     </div>
 
-  </div>
+    <div style="background:white;border:1px solid var(--border);border-radius:8px;padding:32px;display:flex;flex-direction:column;gap:16px;">
+      <div style="color:#B8922A;font-size:18px;letter-spacing:2px;">★★★★★</div>
+      <p style="font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;color:var(--text-dark);line-height:1.6;">"Chelsea was one of the greatest gifts of my postpartum journey. Before our daughter was born, she completely demystified what to expect during childbirth and the weeks that followed."</p>
+      <p style="font-size:13px;color:var(--text-mid);line-height:1.6;">She equipped my husband and me with practical, evidence-based resources that we referenced before delivery, in the hospital, and countless times once we were home. What sets Chelsea apart is the way she cares. She became an extension of our newborn bubble, checking in consistently and making sure I never felt alone as I navigated the early weeks of motherhood. She went above and beyond to provide support, guidance, reassurance, and confidence exactly when I needed it most. She celebrated every milestone right alongside us, no matter how small, and always reminded me of my strength. Her encouragement helped me trust myself as a new mom in ways I never expected. Chelsea will forever be a part of our family's story. We are endlessly grateful to have found her, and I cannot recommend her highly enough to anyone looking for compassionate, knowledgeable, and unwavering support during pregnancy and postpartum.</p>
+      <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--border);">
+        <p style="font-size:13px;font-weight:500;color:var(--text-dark);">— Alexis</p>
+        <p style="font-size:12px;color:var(--text-light);">1st time mom</p>
+      </div>
+    </div>
 
-  <!-- Amazon recommendations link -->
+  </div>
   <div style="background:var(--terracotta-light);border-radius:8px;padding:40px;max-width:700px;margin:0 auto;text-align:center;">
     <p style="font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--terracotta);margin-bottom:12px;">Chelsea's Recommendations</p>
     <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:400;color:var(--text-dark);margin-bottom:12px;">Products I trust & use with <em>every family</em></h3>
@@ -402,72 +418,36 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
   </div>
 
   <div class="package-card">
+    <span class="package-badge">Most Popular</span>
     <div class="package-header">
       <p class="package-name">The Foundation Package</p>
       <p class="package-price">From $1,950</p>
     </div>
     <div class="package-body">
       <p class="package-tagline">Comprehensive support through your baby's first weeks at home — overnight care, expert education, and direct access to me when you need me most.</p>
-      <p class="package-includes">What's included</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>2 overnight shifts (8 hours each)</strong> — two dedicated nights of care within your baby's first month at home. I arrive in the evening and stay until morning, taking every feed, every diaper change, and every settled moment so you can sleep properly and wake up feeling like yourself again. Your two nights can be used whenever you need them most — many families choose one in the first week and one a little later, but this is entirely your call.</span></li>
-        <li><span class="check"></span><span><strong>3 × 2-hour support sessions</strong> personalized to your family's needs — covering any combination of infant feeding, breastfeeding support, sleep foundations, normal newborn behaviors, settling & soothing techniques, burping & wind relief, and building routines.</span></li>
-        <li><span class="check"></span><span><strong>Daytime support available</strong> — sessions can include helping you get out of the house for the first time, supporting feeding schedules, newborn care, transitions back to work, and anything in between. Email to discuss what works for your family.</span></li>
-        <li><span class="check"></span><span><strong>One month of direct access</strong> via text and email — real answers from a real expert, whenever you need them.</span></li>
-        <li><span class="check"></span><span><strong>Personalized to your family</strong> — no rigid programs, no judgement. Support that fits your baby, your values, and your life.</span></li>
-      </ul>
-      <div class="package-note">If a question or concern needs more than a quick text to do it justice, I'll suggest using one of your support sessions — so you always get the depth of support you deserve.</div>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What's included</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>2 overnight shifts (8 hours each)</strong> — two dedicated nights of care within your baby's first month at home. I arrive in the evening and stay until morning, taking every feed, every diaper change, and every settled moment so you can sleep properly and wake up feeling like yourself again. Your two nights can be used whenever you need them most — many families choose one in the first week and one a little later, but this is entirely your call.</span></li>
+          <li><span class="check"></span><span><strong>3 × 2-hour support sessions</strong> personalized to your family's needs — covering any combination of infant feeding, breastfeeding support, sleep foundations, normal newborn behaviors, settling & soothing techniques, burping & wind relief, and building routines.</span></li>
+          <li><span class="check"></span><span><strong>Daytime support available</strong> — sessions can include helping you get out of the house for the first time, supporting feeding schedules, newborn care, transitions back to work, and anything in between. Email to discuss what works for your family.</span></li>
+          <li><span class="check"></span><span><strong>One month of direct access</strong> via text and email — real answers from a real expert, whenever you need them.</span></li>
+          <li><span class="check"></span><span><strong>Personalized to your family</strong> — no rigid programs, no judgement. Support that fits your baby, your values, and your life.</span></li>
+        </ul>
+        <div class="package-note">If a question or concern needs more than a quick text to do it justice, I'll suggest using one of your support sessions — so you always get the depth of support you deserve.</div>
+        <div class="package-note" style="margin-top:8px">Need more than two nights? Additional overnight shifts can be added to this package at $375/night, based on availability.</div>
+      </details>
       <div class="package-cta">
-        <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Enquire about this package</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="package-card">
-    <div class="package-header">
-      <p class="package-name">The Breastfeeding Support Package</p>
-      <p class="package-price">From $600</p>
-    </div>
-    <div class="package-body">
-      <p class="package-tagline">Like learning any new skill, breastfeeding deserves patience, practice, and the right support. With expert guidance at the right moments, your feeding journey can be positive, empowering, and entirely your own.</p>
-      <p class="package-includes">What's included</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>1 prenatal session</strong> — preparing you for breastfeeding before baby arrives: positioning, latch, what to expect, and building confidence before day one.</span></li>
-        <li><span class="check"></span><span><strong>2 postnatal sessions</strong> — ideally within your first week home, when support matters most. Hands-on guidance with latch, supply, feeding cues, and troubleshooting.</span></li>
-        <li><span class="check"></span><span><strong>Primarily in-person</strong> in Maryland — I believe in hands-on support in those early days. Virtual sessions are available after the initial visit.</span></li>
-        <li><span class="check"></span><span><strong>Flexible add-ons available</strong> — additional sessions can be booked as your journey evolves. Every feeding story is different and I'll be there for yours.</span></li>
-      </ul>
-      <div class="package-note">Research shows that when parents have access to skilled lactation support, 90% successfully initiate breastfeeding. You deserve to be in that number.</div>
-      <div class="package-note" style="margin-top:8px">Additional sessions can also be booked for feeding transitions — including moving to a pumping schedule, combining breast and bottle feeding, or preparing for returning to work.</div>
-      <p class="price-note">* Price may vary depending on travel time and location. Please enquire for details.</p>
-      <div class="package-cta">
-        <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Enquire about this package</a>
+        <a href="#enquire" class="cta-btn">Enquire about this package</a>
       </div>
     </div>
   </div>
 </section>
 
 
-  <div class="package-card" style="border-left:3px solid var(--gold)">
-    <div class="package-header" style="background:var(--text-mid)">
-      <p class="package-name">Additional Overnight Shifts</p>
-      <p class="package-price">$375</p>
-    </div>
-    <div class="package-body">
-      <p class="package-tagline">Sometimes you just need one more night. Additional overnight shifts can be added to any existing package — because rest is never a luxury, it's a necessity.</p>
-      <p class="package-includes">Important to know</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>8-hour overnight shift</strong> — same dedicated, hands-on care as your package nights.</span></li>
-        <li><span class="check"></span><span><strong>Available to current and past clients only</strong>, or families with a package already booked. My priority is always my existing families.</span></li>
-        <li><span class="check"></span><span><strong>Limited availability</strong> — additional nights are offered around my existing commitments and cannot always be guaranteed. Enquire early to check availability.</span></li>
-      </ul>
-      <div class="package-note">Additional nights are not sold as standalone bookings. If you're a new family interested in overnight support, please enquire about the Foundation Package.</div>
-      <div class="package-note" style="margin-top:8px">If you feel confident in your newborn care and are simply looking for overnight help without the wider support, I'm happy to refer you to a trusted night doula service. That said — the questions, the doubts, and the "is this normal?" moments don't always wait until morning. my families know they have someone in their corner around the clock, not just overnight. That peace of mind is hard to put a price on.</div>
-      <div class="package-cta">
-        <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Enquire about availability</a>
-      </div>
-    </div>
-  </div>
+
+
 
 
   <!-- BEYOND THE SIX WEEK CHECK -->
@@ -478,18 +458,21 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
     </div>
     <div class="package-body">
       <p class="package-tagline">For the mama who has reached six weeks and realised the support has disappeared — but the hard part hasn't. One guaranteed night of proper sleep every week for a month. Because recovery is not a one-off event.</p>
-      <p class="package-includes">What's included</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>4 overnight shifts — one per week for 4 weeks</strong> — a guaranteed night of sleep every week. I arrive in the evening, take every feed, every diaper change, every settling moment, and you wake up having actually slept. Each week builds on the last as we develop sleep and feeding foundations together.</span></li>
-        <li><span class="check"></span><span><strong>2 daytime support sessions</strong> — in person, tailored to what you need most. Getting out of the house, feeding support, routine building, emotional check-in, connecting you to local resources — whatever this week requires.</span></li>
-        <li><span class="check"></span><span><strong>Ongoing text and email support</strong> — direct access to me throughout the four weeks to assess, adjust, and answer every question as it comes up. No waiting for the next appointment.</span></li>
-        <li><span class="check"></span><span><strong>Sleep and feeding foundations</strong> — each overnight and daytime session is used to gently build sustainable patterns that work for your baby and your family, reviewed and adjusted week by week.</span></li>
-        <li><span class="check"></span><span><strong>Signposting and community connection</strong> — I will connect you to local support, groups, and professionals where helpful, so you leave this package with a wider village than you started with.</span></li>
-      </ul>
-      <div class="package-note" style="border-left:2px solid #8B6B8A;background:#F5EEF5">
-        <strong>This package is for you if:</strong> Your support has faded but the challenges haven't. Your baby has colic or feeding difficulties. You didn't have support from the beginning and need a reset. Your partner is back at work and the evenings feel very long. You are simply exhausted and need someone genuinely in your corner.<br><br>
-        <em>*Price from $2,500 depending on location and specific requirements. Flexible start date — typically booked for weeks 4–8 but available whenever you need it.</em>
-      </div>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What's included</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>4 overnight shifts — one per week for 4 weeks</strong> — a guaranteed night of sleep every week. I arrive in the evening, take every feed, every diaper change, every settling moment, and you wake up having actually slept. Each week builds on the last as we develop sleep and feeding foundations together.</span></li>
+          <li><span class="check"></span><span><strong>2 daytime support sessions</strong> — in person, tailored to what you need most. Getting out of the house, feeding support, routine building, emotional check-in, connecting you to local resources — whatever this week requires.</span></li>
+          <li><span class="check"></span><span><strong>Ongoing text and email support</strong> — direct access to me throughout the four weeks to assess, adjust, and answer every question as it comes up. No waiting for the next appointment.</span></li>
+          <li><span class="check"></span><span><strong>Sleep and feeding foundations</strong> — each overnight and daytime session is used to gently build sustainable patterns that work for your baby and your family, reviewed and adjusted week by week.</span></li>
+          <li><span class="check"></span><span><strong>Signposting and community connection</strong> — I will connect you to local support, groups, and professionals where helpful, so you leave this package with a wider village than you started with.</span></li>
+        </ul>
+        <div class="package-note" style="border-left:2px solid #8B6B8A;background:#F5EEF5">
+          <strong>This package is for you if:</strong> Your support has faded but the challenges haven't. Your baby has colic or feeding difficulties. You didn't have support from the beginning and need a reset. Your partner is back at work and the evenings feel very long. You are simply exhausted and need someone genuinely in your corner.<br><br>
+          <em>*Price from $2,500 depending on location and specific requirements. Flexible start date — typically booked for weeks 4–8 but available whenever you need it.</em>
+        </div>
+      </details>
       <div class="package-cta">
         <a href="#enquire" class="cta-btn">Enquire about this package</a>
       </div>
@@ -500,24 +483,56 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
   <div class="package-card" style="border-left:3px solid #B8922A">
     <div class="package-header" style="background:linear-gradient(135deg,#8A6A1A,#B8922A)">
       <p class="package-name">The Bridge Package</p>
-      <p class="package-price">Enquire for pricing</p>
+      <p class="package-price">From $375/night</p>
     </div>
     <div class="package-body">
       <p class="package-tagline">For whenever you hit a wall. Partner back at work, away for a stretch, or deployed. A difficult week. A baby going through a transition. Or simply a reset — because every family deserves one.</p>
-      <p class="package-includes">What's included</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>1–2 overnight shifts per week based on need</strong> — flexible and responsive. Some weeks you need one night, some weeks you need two. We work it out together based on what is actually happening in your home.</span></li>
-        <li><span class="check"></span><span><strong>Transition support</strong> — whether it is partner returning to work, a sleep regression, a feeding change, or a difficult patch — I bridge the gap so you don't fall through it.</span></li>
-        <li><span class="check"></span><span><strong>Ongoing text and email access</strong> — direct support between visits so nothing festers and every question gets answered in real time.</span></li>
-        <li><span class="check"></span><span><strong>Sleep and feeding assessment and reset</strong> — a fresh pair of expert eyes on what is and isn't working, with practical, gentle adjustments that make a real difference.</span></li>
-        <li><span class="check"></span><span><strong>Signposting to additional support</strong> — mental health resources, local community connections, specialist referrals where needed. You should never feel like you are navigating this alone.</span></li>
-      </ul>
-      <div class="package-note" style="border-left:2px solid #B8922A;background:#FDF5E6">
-        <strong>For our military families:</strong> Partner deployed, posted, or away for training? The Bridge Package was built with you in mind. Solo parenting through a deployment or separation is one of the hardest things a family can navigate. I understand that world — and I will show up for yours. 💛<br><br>
-        <em>Available in person for Maryland families. Pricing depends on duration and requirements — please enquire and we will build something that works for you.</em>
-      </div>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What's included</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>1–2 overnight shifts per week based on need</strong> — flexible and responsive. Some weeks you need one night, some weeks you need two. We work it out together based on what is actually happening in your home.</span></li>
+          <li><span class="check"></span><span><strong>Transition support</strong> — whether it is partner returning to work, a sleep regression, a feeding change, or a difficult patch — I bridge the gap so you don't fall through it.</span></li>
+          <li><span class="check"></span><span><strong>Ongoing text and email access</strong> — direct support between visits so nothing festers and every question gets answered in real time.</span></li>
+          <li><span class="check"></span><span><strong>Sleep and feeding assessment and reset</strong> — a fresh pair of expert eyes on what is and isn't working, with practical, gentle adjustments that make a real difference.</span></li>
+          <li><span class="check"></span><span><strong>Signposting to additional support</strong> — mental health resources, local community connections, specialist referrals where needed. You should never feel like you are navigating this alone.</span></li>
+        </ul>
+        <div class="package-note" style="border-left:2px solid #B8922A;background:#FDF5E6">
+          <strong>For our military families:</strong> Partner deployed, posted, or away for training? The Bridge Package was built with you in mind. Solo parenting through a deployment or separation is one of the hardest things a family can navigate. I understand that world — and I will show up for yours. 💛<br><br>
+          <em>Available in person for Maryland families. Final rate depends on frequency and duration — most families land around $375/night, and we'll confirm the exact plan together.</em>
+        </div>
+        <div class="package-note" style="margin-top:8px">Already have a package with me? A single additional overnight shift is available to current and past clients at the same $375/night rate, offered around existing commitments.</div>
+      </details>
       <div class="package-cta">
         <a href="#enquire" class="cta-btn">Enquire about The Bridge Package</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="secondary-packages-heading">Additional Support</p>
+  <p class="secondary-packages-sub">Not ready for a full package? These can be booked on their own, or added to any package above.</p>
+
+  <div class="package-card">
+    <div class="package-header">
+      <p class="package-name">The Breastfeeding Support Package</p>
+      <p class="package-price">From $600</p>
+    </div>
+    <div class="package-body">
+      <p class="package-tagline">Like learning any new skill, breastfeeding deserves patience, practice, and the right support. With expert guidance at the right moments, your feeding journey can be positive, empowering, and entirely your own.</p>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What's included</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>1 prenatal session</strong> — preparing you for breastfeeding before baby arrives: positioning, latch, what to expect, and building confidence before day one.</span></li>
+          <li><span class="check"></span><span><strong>2 postnatal sessions</strong> — ideally within your first week home, when support matters most. Hands-on guidance with latch, supply, feeding cues, and troubleshooting.</span></li>
+          <li><span class="check"></span><span><strong>Primarily in-person</strong> in Maryland — I believe in hands-on support in those early days. Virtual sessions are available after the initial visit.</span></li>
+          <li><span class="check"></span><span><strong>Flexible add-ons available</strong> — additional sessions can be booked as your journey evolves. Every feeding story is different and I'll be there for yours.</span></li>
+        </ul>
+        <div class="package-note">Research shows that when parents have access to skilled lactation support, 90% successfully initiate breastfeeding. You deserve to be in that number.</div>
+        <p class="price-note">* Price may vary depending on travel time and location. Please enquire for details.</p>
+      </details>
+      <div class="package-cta">
+        <a href="#enquire" class="cta-btn">Enquire about this package</a>
       </div>
     </div>
   </div>
@@ -525,21 +540,25 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
   <div class="package-card" style="border-left:3px solid var(--terracotta)">
     <div class="package-header" style="background:var(--terracotta)">
       <p class="package-name">Support Sessions</p>
-      <p class="package-price">Enquire for pricing</p>
+      <p class="package-price">From $200</p>
     </div>
     <div class="package-body">
       <p class="package-tagline">Not sure you need a full package? A support session gives you expert hands-on help exactly when and where you need it — no commitment beyond that.</p>
-      <p class="package-includes">What a session can cover</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>Getting out of the house</strong> — that first trip out with a newborn can feel overwhelming. I'll be there to help you feel confident and ready.</span></li>
-        <li><span class="check"></span><span><strong>Feeding support</strong> — breastfeeding, bottle feeding, paced feeding, introducing a bottle, or just making sure everything feels right.</span></li>
-        <li><span class="check"></span><span><strong>Schedule and routine support</strong> — building a gentle rhythm that works for your baby and your family.</span></li>
-        <li><span class="check"></span><span><strong>Transition back to work</strong> — pumping schedules, childcare preparation, and making sure you feel ready.</span></li>
-        <li><span class="check"></span><span><strong>Whatever you need</strong> — every session is built around you. Email me and we'll figure out what support looks like for your family.</span></li>
-      </ul>
-      <div class="package-note">Sessions are available in person for Maryland families and virtually for families anywhere. Available as a standalone booking or as an add-on to any existing package.</div>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What a session can cover</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>Getting out of the house</strong> — that first trip out with a newborn can feel overwhelming. I'll be there to help you feel confident and ready.</span></li>
+          <li><span class="check"></span><span><strong>Feeding support</strong> — breastfeeding, bottle feeding, paced feeding, introducing a bottle, or just making sure everything feels right.</span></li>
+          <li><span class="check"></span><span><strong>Schedule and routine support</strong> — building a gentle rhythm that works for your baby and your family.</span></li>
+          <li><span class="check"></span><span><strong>Transition back to work</strong> — pumping schedules, childcare preparation, and making sure you feel ready.</span></li>
+          <li><span class="check"></span><span><strong>Whatever you need</strong> — every session is built around you. Email me and we'll figure out what support looks like for your family.</span></li>
+        </ul>
+        <div class="package-note">Sessions are available in person for Maryland families and virtually for families anywhere. Available as a standalone booking or as an add-on to any existing package.</div>
+        <div class="package-note" style="margin-top:8px">Typically $200–$300 depending on location and session format — confirmed when we talk.</div>
+      </details>
       <div class="package-cta">
-        <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Enquire about a session</a>
+        <a href="#enquire" class="cta-btn">Enquire about a session</a>
       </div>
     </div>
   </div>
@@ -547,22 +566,26 @@ footer .footer-location{font-size:11px;color:rgba(255,255,255,.3)}
   <div class="package-card" style="border-left:3px solid var(--sage,#7A9E7E)">
     <div class="package-header" style="background:#7A9E7E">
       <p class="package-name">Daytime Postpartum Support</p>
-      <p class="package-price">Enquire</p>
+      <p class="package-price">From $50/hr</p>
     </div>
     <div class="package-body">
       <p class="package-tagline">Need an extra pair of expert hands during the day? Whether you need time to rest, recover, shower, or simply breathe — daytime support gives you the space to do that, knowing your baby is in safe, knowledgeable hands.</p>
-      <p class="package-includes">What's included</p>
-      <ul class="package-items">
-        <li><span class="check"></span><span><strong>Newborn care</strong> — feeding support, diaper changes, bathing, settling, and soothing so you can rest during the day.</span></li>
-        <li><span class="check"></span><span><strong>Feeding support</strong> — breastfeeding guidance, bottle preparation, paced feeding, and troubleshooting in the moment.</span></li>
-        <li><span class="check"></span><span><strong>Maternal recovery support</strong> — emotional check-ins, practical guidance on your physical recovery, and signposting to additional resources where needed.</span></li>
-        <li><span class="check"></span><span><strong>Light household support</strong> — baby-related tasks such as bottle washing, sterilising, nursery organization, and preparing feeds.</span></li>
-        <li><span class="check"></span><span><strong>Education on the go</strong> — swaddling, winding, baby wearing, sleep safety, and all the "is this normal?" questions answered in real time.</span></li>
-        <li><span class="check"></span><span><strong>Flexible scheduling</strong> — booked in half-day or full-day shifts to suit your needs. Available as a standalone booking or alongside an existing package.</span></li>
-      </ul>
-      <div class="package-note" style="border-left:2px solid #7A9E7E;background:#EEF3EE">I am not currently offering birth doula services — but if you would like evidence-based guidance around your birth choices, options, or birth plan, please don't hesitate to reach out. I'm always happy to help you feel informed and prepared.</div>
+      <details class="package-details">
+        <summary>See what's included</summary>
+        <p class="package-includes">What's included</p>
+        <ul class="package-items">
+          <li><span class="check"></span><span><strong>Newborn care</strong> — feeding support, diaper changes, bathing, settling, and soothing so you can rest during the day.</span></li>
+          <li><span class="check"></span><span><strong>Feeding support</strong> — breastfeeding guidance, bottle preparation, paced feeding, and troubleshooting in the moment.</span></li>
+          <li><span class="check"></span><span><strong>Maternal recovery support</strong> — emotional check-ins, practical guidance on your physical recovery, and signposting to additional resources where needed.</span></li>
+          <li><span class="check"></span><span><strong>Light household support</strong> — baby-related tasks such as bottle washing, sterilising, nursery organization, and preparing feeds.</span></li>
+          <li><span class="check"></span><span><strong>Education on the go</strong> — swaddling, winding, baby wearing, sleep safety, and all the "is this normal?" questions answered in real time.</span></li>
+          <li><span class="check"></span><span><strong>Flexible scheduling</strong> — booked in half-day or full-day shifts to suit your needs. Available as a standalone booking or alongside an existing package.</span></li>
+        </ul>
+        <div class="package-note" style="border-left:2px solid #7A9E7E;background:#EEF3EE">I am not currently offering birth doula services — but if you would like evidence-based guidance around your birth choices, options, or birth plan, please don't hesitate to reach out. I'm always happy to help you feel informed and prepared.</div>
+        <div class="package-note" style="margin-top:8px">$50–$75/hour depending on scope — half and full-day rates available.</div>
+      </details>
       <div class="package-cta">
-        <a href="mailto:hello@confidentbabysleepco.com" class="cta-btn">Enquire about daytime support</a>
+        <a href="#enquire" class="cta-btn">Enquire about daytime support</a>
       </div>
     </div>
   </div>
