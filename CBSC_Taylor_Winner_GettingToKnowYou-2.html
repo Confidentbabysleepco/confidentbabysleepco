@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taylor — Getting to Know You</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Georgia', serif;
+  background: #FAF7F2;
+  color: #2C2420;
+  padding: 28px 20px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center; margin-bottom: 28px;
+  padding-bottom: 16px; border-bottom: 2px solid #C4714A;
+}
+.header .confetti { font-size: 22px; margin-bottom: 6px; }
+.header h1 { font-size: 26px; font-weight: 300; margin-bottom: 4px; }
+.header .sub { font-size: 13px; color: #A08878; margin-bottom: 6px; line-height: 1.6; }
+.header .logo { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #C4714A; }
+.intro-box {
+  background: #FDF5E6; border-radius: 8px;
+  padding: 16px 18px; border-left: 3px solid #B8922A;
+  font-size: 13.5px; line-height: 1.75; margin-bottom: 24px;
+}
+.intro-box b { color: #B8722A; }
+.perk-box {
+  background: #F4EDE3; border-radius: 8px;
+  padding: 14px 16px; margin-bottom: 26px;
+  font-size: 13px; line-height: 1.7; color: #5C4A3A;
+  border: 1px dashed #C4714A;
+}
+.perk-box .tag {
+  display: inline-block; font-size: 10.5px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #C4714A; font-weight: bold;
+  margin-bottom: 4px;
+}
+.section {
+  margin-bottom: 26px;
+}
+.section-title {
+  font-size: 15px; color: #C4714A; margin-bottom: 12px;
+  padding-bottom: 6px; border-bottom: 1px solid #E8DDD0;
+  letter-spacing: 0.02em;
+}
+.field { margin-bottom: 16px; }
+.field label {
+  display: block; font-size: 13px; color: #5C4A3A;
+  margin-bottom: 6px; font-weight: bold;
+}
+.field .hint {
+  font-weight: normal; font-size: 12px; color: #A08878; display: block; margin-top: 2px;
+}
+input[type="text"], input[type="date"], textarea, select {
+  width: 100%; padding: 10px 12px; border: 1.5px solid #E8DDD0;
+  border-radius: 6px; font-family: 'Georgia', serif; font-size: 14px;
+  background: #FFFFFF; color: #2C2420;
+}
+textarea { min-height: 70px; resize: vertical; }
+input:focus, textarea:focus, select:focus {
+  outline: none; border-color: #C4714A;
+}
+.submit-btn {
+  width: 100%; padding: 14px; margin-top: 8px;
+  background: #C4714A; color: #FFFFFF; border: none;
+  border-radius: 8px; font-family: 'Georgia', serif; font-size: 15px;
+  cursor: pointer; letter-spacing: 0.02em;
+}
+.submit-btn:disabled { cursor: default; }
+.footer-note {
+  text-align: center; font-size: 12px; color: #A08878;
+  margin-top: 18px; line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="confetti">🎉🌙🎉</div>
+  <h1>Getting to Know You, Taylor!</h1>
+  <div class="sub">Congratulations again on winning your free overnight of postpartum doula care — I'm so excited to get to know your family before we get your night(s) on the calendar.</div>
+  <div class="logo">Confident Baby Sleep Co.</div>
+</div>
+
+<div class="intro-box">
+  Hi Taylor! 🤍 I like to get a real picture of a family before we meet — not just logistics, but how you're actually feeling about everything. Nothing here is a test, there's no "right" answer, and you can be as brief or as detailed as you'd like. Just fill this out whenever you have a few quiet minutes.
+</div>
+
+<div class="perk-box">
+  <span class="tag">Your Prize</span><br>
+  Your free overnight is booked alongside <b>one paid night</b> — so we'll be planning for <b>2 nights minimum</b> together. Totally happy to talk through what a second (or third!) night could look like once we connect. 🌙
+</div>
+
+<form id="taylorForm">
+
+  <div class="section">
+    <div class="section-title">Your Family</div>
+    <div class="field">
+      <label>Tell me a little bit about you
+        <span class="hint">Just not the kid part :) — what do you love, what's your week normally look like, whatever feels like "you."</span>
+      </label>
+      <textarea name="About You"></textarea>
+    </div>
+    <div class="field">
+      <label>Your partner
+        <span class="hint">Name, and anything you'd like me to know about them.</span>
+      </label>
+      <input type="text" name="Partner" placeholder="Name + a little about them">
+    </div>
+    <div class="field">
+      <label>Planned time off?</label>
+      <textarea name="Planned Time Off"></textarea>
+    </div>
+    <div class="field">
+      <label>Planned support?
+        <span class="hint">Family in town, meal trains, anyone else who'll be around to help.</span>
+      </label>
+      <textarea name="Planned Support"></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">About Baby</div>
+    <div class="field">
+      <label>Baby's due date or date of birth</label>
+      <input type="text" name="Baby DOB or Due Date" placeholder="e.g. Due Oct 3, or born Aug 2">
+    </div>
+    <div class="field">
+      <label>What are your plans for this birth?
+        <span class="hint">Hospital, birth center, home birth, VBAC, scheduled c-section — whatever feels true right now, even if it's still evolving.</span>
+      </label>
+      <textarea name="Birth Plans"></textarea>
+    </div>
+    <div class="field">
+      <label>How did your previous births go?</label>
+      <textarea name="Previous Births"></textarea>
+    </div>
+    <div class="field">
+      <label>Any concerns around this pregnancy or delivery?
+        <span class="hint">Medical, emotional, anything at all — this stays between us.</span>
+      </label>
+      <textarea name="Pregnancy Delivery Concerns"></textarea>
+    </div>
+    <div class="field">
+      <label>I've seen you do prenatal yoga and you seem really informed on birth &amp; pregnancy — any questions that haven't been answered yet?
+        <span class="hint">Nothing's too small (or too big!) — I'm happy to dig into anything with you.</span>
+      </label>
+      <textarea name="Unanswered Questions"></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Your Girls</div>
+    <div class="field">
+      <label>What kind of support did you have postpartum with your first two girls?
+        <span class="hint">Family help, a doula, nothing at all, a mix — whatever it looked like.</span>
+      </label>
+      <textarea name="Previous Postpartum Support"></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">What Help Looks Like For You</div>
+    <div class="field">
+      <label>What does "help" actually look like for you right now?
+        <span class="hint">Sleep, meals, someone to hold the baby so you can shower, big-sister transition support — whatever comes to mind.</span>
+      </label>
+      <textarea name="What Help Looks Like"></textarea>
+    </div>
+    <div class="field">
+      <label>Where do you feel like I could be the most supportive?</label>
+      <textarea name="Where Most Supportive"></textarea>
+    </div>
+    <div class="field">
+      <label>When are you thinking your first night of care would start?
+        <span class="hint">A rough timeframe is totally fine — right after birth, a few weeks in, whenever things feel hardest.</span>
+      </label>
+      <input type="text" name="When Service Would Start" placeholder="e.g. First 2 weeks postpartum">
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Just For Fun 🎈</div>
+    <div class="field">
+      <label>What football team does your family support?</label>
+      <input type="text" name="Football Team">
+    </div>
+    <div class="field">
+      <label>Your go-to after-birth meal
+        <span class="hint">The one you're already dreaming about.</span>
+      </label>
+      <input type="text" name="Go-To After Birth Meal">
+    </div>
+    <div class="field">
+      <label>What are the girls most excited about this school year? Do they play any sports?</label>
+      <textarea name="Girls School Year Sports"></textarea>
+    </div>
+  </div>
+
+  <button type="submit" class="submit-btn" id="submitBtn">Send to Chelsea 💛</button>
+  <div class="footer-note">Congratulations again, mama — I can't wait to support you through this one. 🤍</div>
+</form>
+
+<script>
+document.getElementById('taylorForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+
+  const formData = new FormData(this);
+  formData.append('_subject', 'Giveaway Winner Intake — Taylor — Confident Baby Sleep Co.');
+
+  try {
+    const response = await fetch('https://formspree.io/f/xlgvvekg', {
+      method: 'POST',
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      btn.textContent = '✓ Sent! Chelsea can\'t wait to connect with you. 💛';
+      btn.style.background = '#7A9E7E';
+    } else {
+      btn.textContent = 'Send to Chelsea 💛';
+      btn.disabled = false;
+      alert('Something went wrong — please email hello@confidentbabysleepco.com directly 💛');
+    }
+  } catch (err) {
+    btn.textContent = 'Send to Chelsea 💛';
+    btn.disabled = false;
+    alert('Something went wrong — please email hello@confidentbabysleepco.com directly 💛');
+  }
+});
+</script>
+
+</body>
+</html>
