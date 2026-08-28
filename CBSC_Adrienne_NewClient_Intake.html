@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adrienne — Getting to Know You</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Georgia', serif;
+  background: #FAF7F2;
+  color: #2C2420;
+  padding: 28px 20px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center; margin-bottom: 28px;
+  padding-bottom: 16px; border-bottom: 2px solid #C4714A;
+}
+.header .logo { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #C4714A; margin-bottom: 6px; }
+.header h1 { font-size: 24px; font-weight: 300; margin-bottom: 4px; }
+.header .sub { font-size: 13px; color: #A08878; margin-bottom: 6px; line-height: 1.6; }
+.intro-box {
+  background: #FDF5E6; border-radius: 8px;
+  padding: 14px 16px; border-left: 3px solid #B8922A;
+  font-size: 13px; line-height: 1.7; margin-bottom: 24px; color: #6E5848;
+}
+.section { margin-bottom: 26px; }
+.section-title {
+  font-size: 11px; font-weight: bold; letter-spacing: 0.14em;
+  text-transform: uppercase; color: #C4714A;
+  margin-bottom: 12px; padding: 8px 12px;
+  background: #FDF0EE; border-radius: 6px;
+  border-left: 3px solid #C4714A;
+}
+.q-item {
+  background: white; border-radius: 8px;
+  padding: 14px 16px; margin-bottom: 8px;
+  border-left: 3px solid #EDD8CC;
+}
+.q-item.sage { border-left-color: #7A9E7E; }
+.q-item.gold { border-left-color: #B8922A; }
+.q-item.terracotta { border-left-color: #C4714A; }
+.q-item.purple { border-left-color: #8A72A0; }
+.q-text { font-size: 14px; line-height: 1.6; color: #2C2420; margin-bottom: 6px; }
+.q-note { font-size: 12px; color: #A08878; font-style: italic; line-height: 1.5; margin-bottom: 8px; }
+.q-answer {
+  width: 100%; border: 1px solid #EDD8CC; border-radius: 6px;
+  padding: 8px 10px; font-family: Georgia, serif;
+  font-size: 13px; color: #2C2420; background: #FAF7F2;
+  resize: vertical; min-height: 50px; outline: none;
+}
+.q-answer:focus { border-color: #C4714A; }
+.q-answer.short { min-height: 36px; }
+.q-input {
+  width: 100%; border: 1px solid #EDD8CC; border-radius: 6px;
+  padding: 8px 10px; font-family: Georgia, serif;
+  font-size: 13px; color: #2C2420; background: #FAF7F2;
+  outline: none;
+}
+.q-input:focus { border-color: #C4714A; }
+.option-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.option-btn {
+  padding: 7px 14px; border-radius: 20px;
+  border: 1px solid #DDD5CC; background: white;
+  font-family: Georgia, serif; font-size: 13px;
+  cursor: pointer; color: #2C2420; transition: all 0.15s;
+}
+.option-btn:hover { border-color: #C4714A; color: #C4714A; }
+.option-btn.selected { background: #C4714A; border-color: #C4714A; color: white; }
+.option-btn.sage.selected { background: #7A9E7E; border-color: #7A9E7E; }
+.option-btn.gold.selected { background: #B8922A; border-color: #B8922A; }
+.option-btn.purple.selected { background: #8A72A0; border-color: #8A72A0; }
+.submit-btn {
+  width: 100%; padding: 16px;
+  background: #C4714A; color: white;
+  border: none; border-radius: 8px;
+  font-family: Georgia, serif; font-size: 16px;
+  cursor: pointer; margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+.submit-btn:hover { background: #A85E3A; }
+.footer {
+  text-align: center; margin-top: 28px;
+  font-size: 11px; color: #C4B8B0;
+  letter-spacing: 0.12em; text-transform: uppercase;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">Confident Baby Sleep Co.</div>
+  <h1>Getting to Know You, Adrienne 💛</h1>
+  <div class="sub">So glad you reached out! A few questions ahead of time means we can spend our call talking about what matters most, rather than filling out forms together.</div>
+</div>
+
+<div class="intro-box">
+  <strong>No pressure at all</strong> — there are no right or wrong answers here, and nothing is set in stone. This just helps me come prepared and figure out which package fits your family best.
+</div>
+
+<!-- ABOUT YOUR FAMILY -->
+<div class="section">
+  <div class="section-title">About Your Family</div>
+
+  <div class="q-item">
+    <div class="q-text">Best phone number and email for you</div>
+    <input class="q-input" type="text" placeholder="Phone and email">
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">Partner's name — will he be involved in our calls or sleep changes at home?</div>
+    <input class="q-input" type="text" placeholder="e.g. back at work full-time, but on board with the plan">
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">Your two older kids — names and ages?</div>
+    <div class="q-note">Helps me think about the whole household, not just the baby</div>
+    <input class="q-input" type="text" placeholder="e.g. Names, ages 2 and 4">
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">Where are you located?</div>
+    <div class="q-note">So I know if in-person support is an option, or if we'll work virtually</div>
+    <input class="q-input" type="text" placeholder="e.g. Severna Park, MD">
+  </div>
+</div>
+
+<!-- BABY & CURRENT SLEEP -->
+<div class="section">
+  <div class="section-title">Baby & Current Sleep</div>
+
+  <div class="q-item sage">
+    <div class="q-text">Baby's name and date of birth</div>
+    <input class="q-input" type="text" placeholder="e.g. approx. 10 weeks old">
+  </div>
+
+  <div class="q-item sage">
+    <div class="q-text">How is night sleep going?</div>
+    <div class="q-note">You mentioned it isn't terrible — tell me what a typical night looks like</div>
+    <textarea class="q-answer" placeholder="Bedtime, number of wake-ups, feeds overnight, morning wake time..."></textarea>
+  </div>
+
+  <div class="q-item terracotta">
+    <div class="q-text">And daytime naps? This is the part I want to hear about in detail.</div>
+    <div class="q-note">Number of naps, typical lengths, where they happen, how baby falls asleep</div>
+    <textarea class="q-answer" placeholder="e.g. short catnaps, only sleeps held/on the go, fights the crib..."></textarea>
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">When did things start feeling harder, and what changed around then?</div>
+    <div class="q-note">You mentioned it's been since about 4 weeks</div>
+    <textarea class="q-answer short" placeholder=""></textarea>
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">How is baby fed, and any feeds overnight?</div>
+    <div class="option-group" id="feeding">
+      <div class="option-btn" onclick="toggle(this,'feeding')">Breastfeeding</div>
+      <div class="option-btn" onclick="toggle(this,'feeding')">Combination feeding</div>
+      <div class="option-btn" onclick="toggle(this,'feeding')">Formula / bottle</div>
+    </div>
+  </div>
+
+  <div class="q-item">
+    <div class="q-text">Have you tried anything so far to help with naps or sleep?</div>
+    <textarea class="q-answer short" placeholder="Schedule changes, products, books, other advice..."></textarea>
+  </div>
+</div>
+
+<!-- LIFE WITH THREE -->
+<div class="section">
+  <div class="section-title">Life With Three Under 5 💛</div>
+
+  <div class="q-item purple">
+    <div class="q-text">What does a typical day look like now that your husband is back at work?</div>
+    <div class="q-note">Who's with you during the day, and how are the older two factoring in</div>
+    <textarea class="q-answer" placeholder=""></textarea>
+  </div>
+
+  <div class="q-item purple">
+    <div class="q-text">Honestly — how are you holding up?</div>
+    <div class="q-note">No need to sugarcoat it. This helps me understand how much hands-on support might help, not just the sleep plan itself</div>
+    <textarea class="q-answer" placeholder=""></textarea>
+  </div>
+</div>
+
+<!-- WHAT SHE'S LOOKING FOR -->
+<div class="section">
+  <div class="section-title">What Would Help Most</div>
+
+  <div class="q-item gold">
+    <div class="q-text">What does a realistic "win" look like for you in the next few weeks?</div>
+    <textarea class="q-answer" placeholder=""></textarea>
+  </div>
+
+  <div class="q-item gold">
+    <div class="q-text">Which type of support are you drawn to?</div>
+    <div class="q-note">Check anything that interests you — we'll talk through what fits when we chat</div>
+    <div class="option-group gold" id="supportType">
+      <div class="option-btn gold" onclick="toggleMulti(this)">A written plan I implement myself, with your guidance</div>
+      <div class="option-btn gold" onclick="toggleMulti(this)">Live daytime support (calls/texts) while I put it into action</div>
+      <div class="option-btn gold" onclick="toggleMulti(this)">In-person or overnight hands-on help</div>
+      <div class="option-btn gold" onclick="toggleMulti(this)">Not sure — I'd like to talk it through</div>
+    </div>
+  </div>
+
+  <div class="q-item gold">
+    <div class="q-text">Any budget or timeline I should know about?</div>
+    <div class="q-note">e.g. before a certain date, or wanting to start as soon as possible</div>
+    <textarea class="q-answer short" placeholder=""></textarea>
+  </div>
+</div>
+
+<!-- BEFORE WE TALK -->
+<div class="section">
+  <div class="section-title">Before We Talk</div>
+
+  <div class="q-item">
+    <div class="q-text">Anything else you'd like me to know before we connect?</div>
+    <textarea class="q-answer short" placeholder="Anything at all"></textarea>
+  </div>
+</div>
+
+<button class="submit-btn" onclick="submitForm(event)">Send to Chelsea 💛</button>
+
+<div class="footer">Confident Baby Sleep Co. · Chelsea Tudhope MSc · hello@confidentbabysleepco.com</div>
+
+<script>
+function toggle(el, groupId) {
+  document.getElementById(groupId).querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+  el.classList.add('selected');
+}
+function toggleMulti(el) {
+  el.classList.toggle('selected');
+}
+
+async function submitForm(e) {
+  e.preventDefault();
+  const btn = document.querySelector('.submit-btn');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+
+  let data = {};
+  data['_subject'] = 'New Client Intake — Adrienne · Confident Baby Sleep Co.';
+
+  document.querySelectorAll('.q-item').forEach(item => {
+    const question = item.querySelector('.q-text');
+    const answer = item.querySelector('.q-answer, .q-input');
+    const selected = item.querySelectorAll('.option-btn.selected');
+    if (question) {
+      const key = question.textContent.trim();
+      if (selected.length) data[key] = Array.from(selected).map(b => b.textContent.trim()).join(', ');
+      if (answer && answer.value.trim()) data[key + ' (notes)'] = answer.value.trim();
+    }
+  });
+
+  try {
+    const response = await fetch('https://formspree.io/f/xlgvvekg', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    if (response.ok) {
+      btn.textContent = '✓ Sent! Chelsea will be in touch soon.';
+      btn.style.background = '#7A9E7E';
+    } else {
+      btn.textContent = 'Send to Chelsea 💛';
+      btn.disabled = false;
+      alert('Something went wrong — please email hello@confidentbabysleepco.com directly 💛');
+    }
+  } catch (err) {
+    btn.textContent = 'Send to Chelsea 💛';
+    btn.disabled = false;
+    alert('Something went wrong — please email hello@confidentbabysleepco.com directly 💛');
+  }
+}
+</script>
+</body>
+</html>
